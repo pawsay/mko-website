@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MKO — Empowering Young Minds &amp; Communities</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-badge">MKO</span>
+        <span>MKO</span>
+      </a>
+
+      <nav id="mainNav">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#donate">Donate</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#volunteers">Volunteers</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#donate" class="btn btn-coral">Donate Now</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">MKO Foundation</div>
+        <h1>We Help Develop Young Minds Through Education Because, Children Are Our Future.</h1>
+        <p>
+          Through learning support, mentorship, and community-led programs, MKO equips children and families with lasting opportunities to thrive.
+        </p>
+        <div class="hero-buttons">
+          <a href="#donate" class="btn btn-coral">Donate Now</a>
+          <a href="#programs" class="btn btn-outline-light">Our Programs</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Impact & Stats -->
+  <section id="donate" class="impact-section">
+    <div class="container">
+      <div class="section-center-head">
+        <div class="eyebrow">See The Big Difference You Can Make</div>
+        <h2>Community Impact Through Your Generous Donations and Efforts</h2>
+      </div>
+
+      <div class="impact-grid">
+        <div class="impact-photo">
+          <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=1000&q=80" alt="MKO community mentor working with children">
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">🤝</div>
+            <div class="stat-number">8,430</div>
+            <div class="stat-label">People Donated</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">💙</div>
+            <div class="stat-number">372</div>
+            <div class="stat-label">Volunteers</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">📚</div>
+            <div class="stat-number">4,875</div>
+            <div class="stat-label">Kids Educated</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🎉</div>
+            <div class="stat-number">656</div>
+            <div class="stat-label">Events Held</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="about-section">
+    <div class="container about-grid">
+      <div class="about-text">
+        <div class="eyebrow">About MKO</div>
+        <h2>Introduce Your Organization</h2>
+        <p>
+          MKO brings together educators, local leaders, and compassionate supporters to create safe learning spaces, supply essential classroom materials, and nurture young potential across underserved communities.
+        </p>
+        <a href="#programs" class="btn btn-coral">Read More</a>
+      </div>
+
+      <div class="about-collage">
+        <img class="collage-main" src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=900&q=80" alt="Children learning together in an MKO classroom">
+        <div class="collage-side">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="Bright classroom learning environment">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=700&q=80" alt="Student reading and writing">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Showcase -->
+  <section class="video-section" aria-label="MKO Community Story Video">
+    <button class="play-btn" id="playVideoBtn" aria-label="Play community highlight video">▶️</button>
+  </section>
+
+  <!-- Video Modal -->
+  <div class="modal-backdrop" id="videoModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">MKO Community Highlight</h3>
+        <button class="modal-close" id="closeModalBtn" aria-label="Close video modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          Replace this placeholder with an embedded YouTube/Vimeo <code>&lt;iframe&gt;</code> or HTML5 <code>&lt;video&gt;</code> tag to stream your highlight reel.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contribution Goal Callout -->
+  <section class="goal-section">
+    <div class="container">
+      <h2>Every Contribution Brings Us Closer To Our Goals</h2>
+      <p>
+        Every gift helps fund books, tutoring sessions, meals, and mentorship so every child has the foundation they need to grow with confidence.
+      </p>
+      <a href="#newsletter" class="btn btn-navy">Contribute Today</a>
+
+      <div class="goal-visual">
+        <div class="goal-blob" aria-hidden="true"></div>
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1000&q=80" alt="Smiling group of children supported by MKO">
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Programs -->
+  <section id="programs" class="programs-section">
+    <div class="container">
+      <div class="section-center-head">
+        <div class="eyebrow">Programs That Inspire</div>
+        <h2>Featured Programs</h2>
+      </div>
+
+      <div class="programs-grid">
+        <div class="program-card">
+          <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1000&q=80" alt="After-school learning program">
+          <div class="program-label">After-School Literacy &amp; Tutoring</div>
+        </div>
+        <div class="program-card">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1000&q=80" alt="Early childhood reading program">
+          <div class="program-label">Early Childhood Reading Circle</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest News & Events -->
+  <section id="news" class="news-section">
+    <div class="container news-grid">
+      <div class="news-list">
+        <div class="news-item">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=500&q=80" alt="Community book drive">
+          <div>
+            <span class="news-tag">Events</span>
+            <h3>Annual Book &amp; Supply Drive</h3>
+            <p>Volunteers gathered over 1,500 storybooks and notebooks for local learning centers.</p>
+          </div>
+        </div>
+
+        <div class="news-item">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=500&q=80" alt="Volunteer mentor workshop">
+          <div>
+            <span class="news-tag">Community</span>
+            <h3>Weekend Mentor Training Workshop</h3>
+            <p>New volunteers completed hands-on sessions focused on encouraging young readers.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="news-side">
+        <div class="eyebrow">Stay Updated</div>
+        <h2>Latest News &amp; Events</h2>
+        <p>
+          Explore recent milestones, upcoming volunteer drives, and community gatherings hosted across the MKO network.
+        </p>
+        <a href="#newsletter" class="btn btn-coral">Join Updates</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How To Make A Difference -->
+  <section class="difference-section">
+    <div class="shape-accent shape-top-left" aria-hidden="true"></div>
+    <div class="shape-accent shape-bottom-right" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="section-center-head">
+        <div class="eyebrow eyebrow-soft">Helping Others In Need</div>
+        <h2>How To Make A Difference</h2>
+      </div>
+
+      <div class="diff-grid">
+        <div class="diff-card">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80" alt="Sponsor a child education">
+          <h3>Sponsor a Child</h3>
+          <p>Provide consistent educational materials, books, and learning support for a student.</p>
+        </div>
+
+        <div class="diff-card">
+          <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="Volunteer with MKO">
+          <h3>Volunteer With Us</h3>
+          <p>Share your time and skills by tutoring, organizing workshops, or supporting local events.</p>
+        </div>
+
+        <div class="diff-card">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80" alt="Show up and support community">
+          <h3>Show Up and Support</h3>
+          <p>Attend community fundraisers, spread awareness, and stand with families year-round.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials-section">
+    <div class="container test-grid">
+      <div class="test-quote-box">
+        <div class="eyebrow">Stories From Supporters</div>
+        <h2>See What Our Sponsors and Volunteers Have to Say</h2>
+
+        <div class="quote-block">
+          <p>
+            “Supporting MKO has shown me firsthand how small, steady contributions translate into real classroom confidence and joy for students.”
+          </p>
+          <div class="quote-author">— Helena P., Sponsor since 2022</div>
+        </div>
+
+        <div class="quote-block">
+          <p>
+            “Volunteering with MKO is the highlight of my week. Watching kids light up when they finish a book on their own is unforgettable.”
+          </p>
+          <div class="quote-author">— Shawn G., Volunteer educator since 2021</div>
+        </div>
+      </div>
+
+      <div class="test-photos">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Volunteers collaborating">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="Students engaged in class">
+        <img class="tall" src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1000&q=80" alt="Group learning session with mentor">
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet Our Volunteers -->
+  <section id="volunteers" class="volunteers-section">
+    <div class="container">
+      <div class="section-center-head">
+        <div class="eyebrow">So Many Great People</div>
+        <h2>Meet Our Volunteers</h2>
+      </div>
+
+      <div class="vol-grid">
+        <div class="vol-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Volunteer John Smith">
+          <div class="vol-name">John Smith</div>
+          <div class="vol-role">Volunteer</div>
+        </div>
+
+        <div class="vol-card">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Volunteer Sarah Jones">
+          <div class="vol-name">Sarah Jones</div>
+          <div class="vol-role">Volunteer</div>
+        </div>
+
+        <div class="vol-card">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&q=80" alt="Volunteer David Williams">
+          <div class="vol-name">David Williams</div>
+          <div class="vol-role">Volunteer</div>
+        </div>
+
+        <div class="vol-card">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80" alt="Volunteer Amanda Wilson">
+          <div class="vol-name">Amanda Wilson</div>
+          <div class="vol-role">Volunteer</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Sign Up -->
+  <section id="newsletter" class="newsletter-bar">
+    <div class="container">
+      <h2>Sign Up For Our Newsletter</h2>
+      <p>Sign up with your email address to receive news and updates from our organization.</p>
+
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+        <button type="submit" class="btn btn-coral">Sign Up</button>
+      </form>
+      <div class="newsletter-status" id="newsletterStatus" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>MKO</strong> — Empowering Young Minds Through Education</div>
+      <div>© <span id="year"></span> MKO. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
